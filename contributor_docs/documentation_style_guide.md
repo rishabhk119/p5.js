@@ -277,6 +277,21 @@ To understand the structure of p5.js’ web accessibility features for contribut
 
 **[⬆ back to top](#table-of-contents)**
 
+### Accessible iframe names
+
+When embedding external content with an `<iframe>` (for example, videos, maps, or other interactive media), always provide an accessible name so screen readers can identify the frame’s purpose.[file:1]
+
+- Use a concise, descriptive `title` attribute that describes the content or purpose of the frame, for example:[file:1]
+
+  ```html
+  <iframe
+    src="https://www.youtube.com/embed/YkfG7Ggpi_o?rel=0"
+    width="720"
+    height="405"
+    allowfullscreen
+    title="p5.js Contributors Conference 2019 video">
+  </iframe>
+
 ## Whitespace
 
 - Indent blocks 2 spaces.
